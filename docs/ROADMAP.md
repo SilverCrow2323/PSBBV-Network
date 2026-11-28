@@ -26,3 +26,8 @@ Manifest identity and schema checks pass; capabilities and permissions match the
 
 ## Release target
 Remain at the current 0.1.0 / planned baseline until the first portable domain model and Vita integration are both implemented and qualified.
+
+## Evening integration evidence — 2026-11-28
+
+- Verified [Network node validation #46124422116](https://github.com/SilverCrow2323/PSBBV-Network/actions/runs/46124422116) on `9adc7ec`; the separate HTTPS endpoint-policy host tests passed in [run #45848943242](https://github.com/SilverCrow2323/PSBBV-Network/actions/runs/45848943242).
+- Remaining gate: connect status and endpoint policy to Core lifecycle and test real Vita connectivity; no live-network device validation is claimed.
