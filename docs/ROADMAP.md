@@ -31,3 +31,8 @@ Remain at the current 0.1.0 / planned baseline until the first portable domain m
 
 - Verified [Network node validation #46124422116](https://github.com/SilverCrow2323/PSBBV-Network/actions/runs/46124422116) on `9adc7ec`; the separate HTTPS endpoint-policy host tests passed in [run #45848943242](https://github.com/SilverCrow2323/PSBBV-Network/actions/runs/45848943242).
 - Remaining gate: connect status and endpoint policy to Core lifecycle and test real Vita connectivity; no live-network device validation is claimed.
+
+## Release readiness verification — 2026-11-28
+
+- Workflow evidence: https://github.com/SilverCrow2323/PSBBV-Network/actions/runs/46179978960.
+- The node-identity contract passed on `1d1abf5`. This is a host manifest check, not a live connectivity test. HTTPS endpoint behavior, timeout/retry handling and Vita network integration remain open.
