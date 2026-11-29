@@ -36,3 +36,9 @@ Remain at the current 0.1.0 / planned baseline until the first portable domain m
 
 - Workflow evidence: https://github.com/SilverCrow2323/PSBBV-Network/actions/runs/46179978960.
 - The node-identity contract passed on `1d1abf5`. This is a host manifest check, not a live connectivity test. HTTPS endpoint behavior, timeout/retry handling and Vita network integration remain open.
+
+
+## Core contract v1 synchronization — 2026-11-29
+
+- Linked the Network node to PSBBV Core's versioned manifest/lifecycle contract.
+- Added identity regression coverage for manifest schema version, Core API version and node semantic version. The pinned schema remains byte-identical to the Core contract copy; network request security and physical Vita connectivity remain separate gates.
