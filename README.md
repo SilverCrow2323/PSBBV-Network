@@ -38,3 +38,8 @@ Host tests, TLS/URL policy tests, secret-redaction checks, bounded-response test
 ## Status
 
 Repository bootstrap and product boundary only. Planned features are not yet implemented. English UI/docs and SPDW Factory identity are required.
+
+
+## Manifest validation gate
+
+Run `python tests/validate_manifest.py` before changing the node manifest or its pinned Core schema. The negative fixtures cover malformed identifiers, array bounds and duplicate capability, permission and platform identifiers. Keep the local schema synchronized with the versioned PSBBV Core contract; a passing node check does not prove Vita integration or hardware behavior.
